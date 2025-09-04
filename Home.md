@@ -137,7 +137,7 @@ print(dt1.diff_for_humans(dt2))  # "in 3 days", "2 hours ago", etc.
 
 ## 🔗 Useful Links
 
-- **GitHub Repository:** [https://github.com/sandysh/pycarbon](https://github.com/sandysh/pycarbon)  
+- **GitHub Repository:** [https://github.com/sandysh/momentpy](https://github.com/sandysh/momentpy)  
 - **PyPI:** `pip install momentpy`  
 
 ---
